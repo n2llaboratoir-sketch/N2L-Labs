@@ -65,4 +65,4 @@ Une fois la première Release publiée, remplacer ce bouton par un lien direct d
 
 Conserver un nom de fichier stable (`N2L-Studio-V2-Setup.exe`) permet au site de toujours télécharger automatiquement la dernière Release.
 
-- **N2L Image** — petit éditeur de visuels pour cadeaux TikTok, textes, polices et export transparent.
+- **N2L Image** — disponible sur Windows, téléchargement direct de la dernière Release (`N2L.Image.exe`).
