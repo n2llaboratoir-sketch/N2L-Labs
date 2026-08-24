@@ -64,3 +64,5 @@ Une fois la première Release publiée, remplacer ce bouton par un lien direct d
 `https://github.com/n2llaboratoir-sketch/N2L-Studio-V2/releases/latest/download/N2L-Studio-V2-Setup.exe`
 
 Conserver un nom de fichier stable (`N2L-Studio-V2-Setup.exe`) permet au site de toujours télécharger automatiquement la dernière Release.
+
+- **N2L Image** — petit éditeur de visuels pour cadeaux TikTok, textes, polices et export transparent.
